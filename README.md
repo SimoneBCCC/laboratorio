@@ -8,7 +8,8 @@ Pagina: https://simonebccc.github.io/laboratorio/
 
 - `index.html` e `app.js`: la pagina
 - `dati/`: ambienti, luci, persone e pietre
-- `hero_laboratorio.gif`, `hero_laboratorio.jpg`: i banner della firma di posta
+- `banner_laboratorio.gif`, `banner_laboratorio.jpg`: banner basso della firma di posta (da mostrare a 480 x 120)
+- `hero_laboratorio.gif`, `hero_laboratorio.jpg`: banner grande (560 x 200)
 - `hero_officina.jpg`: stesso banner fermo, per chi ha ancora la firma precedente
 
 Per portare chi clicca dritto a un'esperienza basta aggiungere all'indirizzo: `#fresa`, `#lucidacoste`, `#waterjet`, `#cnc`, `#finitura`, `#imballo`, `#sfida`, `#carroponte`, `#uffici`.
